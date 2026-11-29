@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for [@sihooleebd](https://github.com/sihooleebd)'s projects.
+Homebrew formulae and casks for [@sihooleebd](https://github.com/sihooleebd)'s projects.
 
 ```sh
 brew tap sihooleebd/tap
@@ -18,6 +18,19 @@ brew install sihooleebd/tap/orbit
 | Formula | Description |
 | :------ | :---------- |
 | [`orbit`](Formula/orbit.rb) | Terminal music player with gapless playback, a 10-band EQ and offline radio |
+
+## Casks
+
+| Cask | Description |
+| :--- | :---------- |
+| [`textream`](Casks/textream.rb) | Teleprompter with Korean/English speech tracking and rehearsal mode (Apple Silicon, macOS 15+) |
+
+```sh
+brew install --cask sihooleebd/tap/textream
+```
+
+Use the full name: plain `textream` resolves to the upstream cask in homebrew/cask.
+The app is ad-hoc signed, not notarized; the cask clears the quarantine flag on install.
 
 ## Notes
 

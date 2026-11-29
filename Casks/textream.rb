@@ -8,13 +8,13 @@ cask "textream" do
   homepage "https://github.com/sihooleebd/textream"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Textream.app"
 
   # Ad-hoc signed, not notarized: Gatekeeper would block it otherwise.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Textream.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Textream.app"], sudo: false
   end
 
   zap trash: [

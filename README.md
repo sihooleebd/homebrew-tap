@@ -26,6 +26,7 @@ brew install sihooleebd/tap/orbit
 | [`textream`](Casks/textream.rb) | Teleprompter with Korean/English speech tracking and rehearsal mode (Apple Silicon, macOS 15+) |
 
 ```sh
+brew trust sihooleebd/tap   # newer Homebrew refuses untrusted taps
 brew install --cask sihooleebd/tap/textream
 ```
 

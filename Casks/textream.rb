@@ -1,6 +1,6 @@
 cask "textream" do
-  version "1.8.0"
-  sha256 "d80c3cd0cd12ec21945112bb339200d20734933b3ead655450b0d34078b58db7"
+  version "1.7.1.1"
+  sha256 "1931a962d33d44e6c55ddd9337354c1db4759172d7e46f39a88d0f2e42b7f435"
 
   url "https://github.com/sihooleebd/textream/releases/download/v#{version}/Textream-#{version}.zip"
   name "Textream"

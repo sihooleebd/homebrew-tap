@@ -1,8 +1,8 @@
 class Orbit < Formula
   desc "Terminal music player with gapless playback, a 10-band EQ and offline radio"
   homepage "https://github.com/sihooleebd/orbit"
-  url "https://github.com/sihooleebd/orbit/archive/refs/tags/v0.3.6.tar.gz"
-  sha256 "047e9869ac242b2de7797bc7dba6eec43a5e27041091105c6b6dba65e0a8331c"
+  url "https://github.com/sihooleebd/orbit/archive/refs/tags/v0.3.7.tar.gz"
+  sha256 "3101d559c43cfe45c10f88aaa41436edbfd6a6d16953994599d8fc8aced4b07b"
   license "MIT"
   head "https://github.com/sihooleebd/orbit.git", branch: "master"
 
